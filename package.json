@@ -652,9 +652,9 @@
   },
   "license": "MIT",
   "devDependencies": {
-    "axe-core": "^4.14.0",
-    "puppeteer": "^25.16.0",
-    "sharp": "^0.35.5"
+    "axe-core": "^4.14.1",
+    "puppeteer": "^26.0.0",
+    "sharp": "^0.35.6"
   },
   "allowScripts": {
     "better-sqlite3-multiple-ciphers@13.0.3": true,
